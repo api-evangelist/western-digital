@@ -1,4 +1,4 @@
-# western-digital (western-digital)
+# Western Digital
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,46 +66,170 @@
 
 Western Digital is a global leader in data infrastructure, providing storage solutions including hard disk drives, solid state drives, flash memory, and data center systems. Their developer program exposes the WD My Cloud Home REST API enabling third-party applications to manage files, folders, thumbnails, shares, and user accounts stored on WD My Cloud Home devices.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/western-digital/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/western-digital/refs/heads/main/apis.yml)
+**Areas:** Fortune 500
 
-## Timestamps
+## Western Digital on APIs.io
 
-- **Modified:** 2026-05-19
+Everything profiled for Western Digital is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/western-digital/](https://apis.io/providers/western-digital/)** — or go straight to one of the APIs or properties below.
 
-## APIs
+### APIs (7)
 
-### WD My Cloud Home API
+- [western-digital Authentication API](https://apis.io/apis/western-digital/western-digital-authentication-api/) — OAuth 2.0 authorization and token operations.
+- [western-digital Configuration API](https://apis.io/apis/western-digital/western-digital-configuration-api/) — Retrieve dynamic service endpoint configuration.
+- [western-digital Device API](https://apis.io/apis/western-digital/western-digital-device-api/) — Device registration and discovery.
+- [western-digital Files API](https://apis.io/apis/western-digital/western-digital-files-api/) — File and folder CRUD operations.
+- [western-digital Search API](https://apis.io/apis/western-digital/western-digital-search-api/) — Search files by parent directory.
+- [western-digital Sharing API](https://apis.io/apis/western-digital/western-digital-sharing-api/) — Create and manage file shares.
+- [western-digital User API](https://apis.io/apis/western-digital/western-digital-user-api/) — User account information.
 
-The WD My Cloud Home REST API enables off-device applications to manage files and folders on a user's My Cloud Home NAS device. It supports file upload, download, listing, search, sharing, thumbnails, and device discovery via OAuth 2.0 authentication. Applications call a configuration endpoint to obtain service URLs dynamically.
+### Published properties
 
-- **Human URL:** [https://developer.westerndigital.com/develop/wd-my-cloud-home/](https://developer.westerndigital.com/develop/wd-my-cloud-home/)
-- **Base URL:** `https://device.mycloud.com`
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Tags
+#### Agentic access (1)
 
-- Cloud Storage
-- File Management
-- NAS
-- Consumer
+Which operations an agent can call, which act, and which need a human in the loop.
 
-#### Properties
+- [Western Digital Agentic Access](https://apis.io/agentic-access/western-digital/western-digital-agentic-access/)
 
-- [Documentation](https://developer.westerndigital.com/develop/wd-my-cloud-home/)
-- [Portal](https://developer.westerndigital.com/develop/wd/api.html)
-- [OpenAPI](https://raw.githubusercontent.com/api-evangelist/western-digital/refs/heads/main/openapi/western-digital-my-cloud-home-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [SDK](https://developer.westerndigital.com/develop/wd/sdk.html)
-- [Getting Started](https://developer.westerndigital.com/develop/wd-my-cloud-home/discover/off-device-applications/creating-off-device-apps.html)
-- [Postman Collection](collections/western-digital-my-cloud-home.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/western-digital-my-cloud-home.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### JSON Schema (2)
 
-## Common Properties
+The data models the API reads and writes.
+
+- [Device](https://apis.io/schemas/western-digital/western-digital-device/)
+- [File Item](https://apis.io/schemas/western-digital/western-digital-file/)
+
+#### JSON Structure (1)
+
+Data models expressed in JSON Structure.
+
+- [Western Digital File Structure](https://apis.io/json-structure/western-digital/western-digital-file-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Western Digital Context](https://apis.io/jsonld/western-digital/western-digital-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Western Digital Vocabulary](https://apis.io/vocabularies/western-digital/western-digital-vocabulary/)
+
+#### Examples (2)
+
+Example requests and responses.
+
+- [Western Digital Create Share Example](https://apis.io/examples/western-digital/western-digital-create-share-example/)
+- [Western Digital List Files Example](https://apis.io/examples/western-digital/western-digital-list-files-example/)
+
+#### Collections (8)
+
+Postman and Open Collection request collections.
+
+- [WD My Cloud Home Authentication API](https://apis.io/collections/western-digital/open-western-digital-authentication-api/)
+- [WD My Cloud Home Authentication Configuration API](https://apis.io/collections/western-digital/open-western-digital-configuration-api/)
+- [WD My Cloud Home Authentication Device API](https://apis.io/collections/western-digital/open-western-digital-device-api/)
+- [WD My Cloud Home Authentication Files API](https://apis.io/collections/western-digital/open-western-digital-files-api/)
+- [WD My Cloud Home API](https://apis.io/collections/western-digital/open-western-digital-my-cloud-home/)
+- [WD My Cloud Home Authentication Search API](https://apis.io/collections/western-digital/open-western-digital-search-api/)
+- [WD My Cloud Home Authentication Sharing API](https://apis.io/collections/western-digital/open-western-digital-sharing-api/)
+- [WD My Cloud Home Authentication User API](https://apis.io/collections/western-digital/open-western-digital-user-api/)
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [Western Digital — jsonschema rules](https://apis.io/rules/western-digital/western-digital-jsonschema-spectral-rules/)
+- [Western Digital API Rules](https://apis.io/rules/western-digital/western-digital-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Western Digital Authentication](https://apis.io/security/western-digital/western-digital-authentication/)
+- [Western Digital Domain Security](https://apis.io/security/western-digital/western-digital-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Western Digital Plans Pricing](https://apis.io/plans/western-digital/western-digital-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Western Digital Rate Limits](https://apis.io/rate-limits/western-digital/western-digital-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Western Digital Finops](https://apis.io/finops/western-digital/western-digital-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.westerndigital.com)
-- [Portal](https://developer.westerndigital.com)
 - [Documentation](https://developer.westerndigital.com/develop/wd-my-cloud-home/)
-- [SDK](https://developer.westerndigital.com/develop/wd/sdk.html)
-- [Privacy Policy](https://www.westerndigital.com/legal/privacy-statement)
-- [Terms of Service](https://www.westerndigital.com/legal/terms-of-use)
-- [Git Hub](https://github.com/westerndigitalcorporation)
-- [LinkedIn](https://www.linkedin.com/company/western-digital)
-- [Integrations](https://www.westerndigital.com/company/partners)
+- [Blog](https://blog.westerndigital.com/feed/)
+- [Terms of service](https://www.westerndigital.com/legal/terms-of-use)
+- [Privacy policy](https://www.westerndigital.com/legal/privacy-statement)
+
+## API Evangelist rating
+
+**Kin Score 39.6** — developing · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 51.8 |
+| Contract quality | 59.3 |
+| Contract governance | 13.6 |
+| Operational transparency | 13.2 |
+| Developer ergonomics | 48.8 |
+| Access clarity | 28.9 |
+
+**Agent readiness 21.3** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/western-digital/](https://apis.io/providers/western-digital/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Western Digital: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/western-digital/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
