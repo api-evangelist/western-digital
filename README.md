@@ -66,7 +66,7 @@
 
 Western Digital is a global leader in data infrastructure, providing storage solutions including hard disk drives, solid state drives, flash memory, and data center systems. Their developer program exposes the WD My Cloud Home REST API enabling third-party applications to manage files, folders, thumbnails, shares, and user accounts stored on WD My Cloud Home devices.
 
-**Areas:** Fortune 500
+**Areas:** Fortune 500 · Storage · Hard Drives · Data Center · Gaming · Surveillance · Enterprise · NAS - Fortune 500
 
 ## Western Digital on APIs.io
 
@@ -92,12 +92,23 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Western Digital Agentic Access](https://apis.io/agentic-access/western-digital/western-digital-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (13)
 
 The data models the API reads and writes.
 
 - [Device](https://apis.io/schemas/western-digital/western-digital-device/)
+- [DeviceListResponse](https://apis.io/schemas/western-digital/western-digital-device-list-response/)
 - [File Item](https://apis.io/schemas/western-digital/western-digital-file/)
+- [FileCreateRequest](https://apis.io/schemas/western-digital/western-digital-file-create-request/)
+- [FileItem](https://apis.io/schemas/western-digital/western-digital-file-item/)
+- [FileUpdateRequest](https://apis.io/schemas/western-digital/western-digital-file-update-request/)
+- [FilesResponse](https://apis.io/schemas/western-digital/western-digital-files-response/)
+- [ServiceConfiguration](https://apis.io/schemas/western-digital/western-digital-service-configuration/)
+- [Share](https://apis.io/schemas/western-digital/western-digital-share/)
+- [ShareCreateRequest](https://apis.io/schemas/western-digital/western-digital-share-create-request/)
+- [TokenResponse](https://apis.io/schemas/western-digital/western-digital-token-response/)
+- [UserAccount](https://apis.io/schemas/western-digital/western-digital-user-account/)
+- [UserInfo](https://apis.io/schemas/western-digital/western-digital-user-info/)
 
 #### JSON Structure (1)
 
@@ -144,12 +155,13 @@ Spectral rulesets for the provider's contracts.
 - [Western Digital — jsonschema rules](https://apis.io/rules/western-digital/western-digital-jsonschema-spectral-rules/)
 - [Western Digital API Rules](https://apis.io/rules/western-digital/western-digital-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Western Digital Authentication](https://apis.io/security/western-digital/western-digital-authentication/)
 - [Western Digital Domain Security](https://apis.io/security/western-digital/western-digital-domain-security/)
+- [Western Digital Vulnerability Disclosure](https://apis.io/security/western-digital/western-digital-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
@@ -175,24 +187,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.westerndigital.com)
 - [Documentation](https://developer.westerndigital.com/develop/wd-my-cloud-home/)
+- [Support](https://www.westerndigital.com/support)
+- [Changelog](https://www.westerndigital.com/explore/whats-new)
 - [Blog](https://blog.westerndigital.com/feed/)
+- [Security](https://www.westerndigital.com/support/product-security)
+- [Trust centre](https://www.westerndigital.com/privacy-center/trust)
 - [Terms of service](https://www.westerndigital.com/legal/terms-of-use)
 - [Privacy policy](https://www.westerndigital.com/legal/privacy-statement)
 
 ## API Evangelist rating
 
-**Kin Score 39.6** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 42.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 51.8 |
-| Contract quality | 59.3 |
+| Discoverability | 58.9 |
+| Contract quality | 66.6 |
 | Contract governance | 13.6 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 48.8 |
-| Access clarity | 28.9 |
+| Access clarity | 36.2 |
 
-**Agent readiness 21.3** — agent-aware
+**Agent readiness 20.9** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -217,8 +233,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 24.5** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/western-digital/](https://apis.io/providers/western-digital/).
 
